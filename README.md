@@ -6,6 +6,14 @@ it exists so that one approval in the admin is durably saved to git, and so
 anyone can browse the whole archive in one place.
 
 <!-- BEGIN:INDEX -->
+
+| Article | Author | Subject | Published |
+|---|---|---|---|
+| [Kya Girls Masturbate Karti Hain? Myths, Facts Aur Privacy](kya-girls-masturbate-karti-hain-myths-facts-aur-privacy-37d577d7.md) | tarun kumar | — | 2026-12-09 |
+| [Python Call Stack, Mutable Defaults & Exam-Ready Patterns](python-memory-call-stack-exam-playbook.md) | Tanya Gupta | python-programming | 2026-12-07 |
+| [How to Revise a 40-Page Chapter in 25 Minutes](revise-chapter-twenty-five-minutes.md) | Tanya Gupta | — | 2026-12-07 |
+| [Your Website Looks Like AI Slop? Stop Adding Effects and Start Making Design Decisions.](your-website-looks-like-ai-slop-stop-adding-effects-and-start-making-d-5382b07b.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-06 |
+
 <!-- END:INDEX -->
 
 ## Layout
