@@ -9,7 +9,7 @@ collaborators: ["Tarun Dilwal | AgenticEngr", "tarun kumar"]
 summary: "Three contributors unpack how Python binds names, reuses stack frames in recursion, and catches the mutable default trap before university practicals."
 subject: "python-programming"
 tags: ["python", "call-stack", "recursion", "viva-prep", "bca-notes"]
-cover: "/subjects/python-programming.jpg"
+cover: "https://blackstudy.pages.dev/subjects/python-programming.jpg"
 coverCredit: "BlackStudy Python Studio · Collab edition"
 createdAt: "2026-12-07T06:30:00.000Z"
 publishedAt: "2026-12-07T06:30:00.000Z"
