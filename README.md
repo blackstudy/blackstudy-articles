@@ -9,6 +9,7 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [Kabir Singh Ke Gaane Aur 16 Saal Wali Yaadein](kabir-singh-ke-gaane-aur-16-saal-wali-yaadein-837f98a1.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-09 |
 | [Kya Girls Masturbate Karti Hain? Myths, Facts Aur Privacy](kya-girls-masturbate-karti-hain-myths-facts-aur-privacy-37d577d7.md) | tarun kumar | — | 2026-12-09 |
 | [Python Call Stack, Mutable Defaults & Exam-Ready Patterns](python-memory-call-stack-exam-playbook.md) | Tanya Gupta | python-programming | 2026-12-07 |
 | [How to Revise a 40-Page Chapter in 25 Minutes](revise-chapter-twenty-five-minutes.md) | Tanya Gupta | — | 2026-12-07 |
