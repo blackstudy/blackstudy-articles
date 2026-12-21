@@ -9,6 +9,8 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [Mix Two Subjects in One Session Without Mixing Them Up](mix-two-subjects-interleaved.md) | Tanya Gupta | — | 2026-12-21 |
+| [Async/Await vs Promises: Picking the Right Async Style](async-await-vs-promises.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-21 |
 | [10‑Day Revision Plan Using Spacing to Beat Forgetting](10-day-revision-spacing.md) | Tanya Gupta | — | 2026-12-20 |
 | [Kabir Singh Ke Gaane Aur 16 Saal Wali Yaadein](kabir-singh-ke-gaane-aur-16-saal-wali-yaadein-837f98a1.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-09 |
 | [Kya Girls Masturbate Karti Hain? Myths, Facts Aur Privacy](kya-girls-masturbate-karti-hain-myths-facts-aur-privacy-37d577d7.md) | tarun kumar | — | 2026-12-09 |
