@@ -9,6 +9,7 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [Turn a 40‑Page Chapter into a 4‑Minute Explainer with the Feynman Technique](four-minute-feynman-explainer.md) | Tanya Gupta | — | 2026-12-22 |
 | [Mix Two Subjects in One Session Without Mixing Them Up](mix-two-subjects-interleaved.md) | Tanya Gupta | — | 2026-12-21 |
 | [Async/Await vs Promises: Picking the Right Async Style](async-await-vs-promises.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-21 |
 | [10‑Day Revision Plan Using Spacing to Beat Forgetting](10-day-revision-spacing.md) | Tanya Gupta | — | 2026-12-20 |
