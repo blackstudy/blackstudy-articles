@@ -9,6 +9,7 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [Why 25‑Minute Pomodoro Timers Misfire and How to Tweak Them](pomodoro-timer-tweak.md) | Tanya Gupta | — | 2026-12-24 |
 | [Simplifying Git Branching for Solo Projects](simplifying-git-branching-solo.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-23 |
 | [How TypeScript’s Static Checks Catch Bugs JavaScript Tests Miss](typescript-static-checks.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-22 |
 | [Turn a 40‑Page Chapter into a 4‑Minute Explainer with the Feynman Technique](four-minute-feynman-explainer.md) | Tanya Gupta | — | 2026-12-22 |
