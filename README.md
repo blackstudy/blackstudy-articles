@@ -9,6 +9,7 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [Turn Class Notes into Revision Questions with a One‑Page Cornell Sheet](one-page-cornell-revision.md) | Tanya Gupta | — | 2026-12-25 |
 | [Read a Stack Trace in 60 Seconds: A Practical Guide for Students](read-stack-trace-60-seconds.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-24 |
 | [Why 25‑Minute Pomodoro Timers Misfire and How to Tweak Them](pomodoro-timer-tweak.md) | Tanya Gupta | — | 2026-12-24 |
 | [Simplifying Git Branching for Solo Projects](simplifying-git-branching-solo.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-23 |
