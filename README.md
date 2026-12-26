@@ -9,6 +9,7 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [Revise Diagrams Quickly: 5 Smart Tweaks That Save Time](revise-diagrams-quickly.md) | Tanya Gupta | — | 2026-12-26 |
 | [Why Talking Through Bugs Uncovers Hidden Mistakes](rubber-duck-debugging.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-25 |
 | [Turn Class Notes into Revision Questions with a One‑Page Cornell Sheet](one-page-cornell-revision.md) | Tanya Gupta | — | 2026-12-25 |
 | [Read a Stack Trace in 60 Seconds: A Practical Guide for Students](read-stack-trace-60-seconds.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-24 |
