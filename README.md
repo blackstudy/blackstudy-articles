@@ -9,6 +9,9 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [The HTTP Status Codes You Actually Need for a REST API](http-status-codes-rest.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-27 |
+| [Surviving the Night Before an Exam: Eight Hours of Science‑Backed Study](surviving-night-before-exam.md) | Tanya Gupta | — | 2026-12-27 |
+| [Console Logs vs Breakpoints: Choosing Your Debugging Strategy](console-logs-breakpoints-debugging-strategy.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-27 |
 | [Revise Diagrams Quickly: 5 Smart Tweaks That Save Time](revise-diagrams-quickly.md) | Tanya Gupta | — | 2026-12-26 |
 | [Why Talking Through Bugs Uncovers Hidden Mistakes](rubber-duck-debugging.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-25 |
 | [Turn Class Notes into Revision Questions with a One‑Page Cornell Sheet](one-page-cornell-revision.md) | Tanya Gupta | — | 2026-12-25 |
