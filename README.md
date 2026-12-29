@@ -9,6 +9,7 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [How to Guess Exam Questions Using Past Papers and Testing](guess-exam-questions-past-papers.md) | Tanya Gupta | — | 2026-12-29 |
 | [Demystifying Cache-Control Directives for Web Performance](cache-control-directives-web-performance.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-28 |
 | [Why Learning Styles Fail Your Exam Prep](learning-styles-fail-exam-prep.md) | Tanya Gupta | — | 2026-12-28 |
 | [The HTTP Status Codes You Actually Need for a REST API](http-status-codes-rest.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-27 |
