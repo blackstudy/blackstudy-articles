@@ -9,6 +9,7 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [Turn Rote Answers into Full‑Mark Answers with Elaborative Interrogation](rote-to-full-mark.md) | Tanya Gupta | — | 2026-12-30 |
 | [REST vs GraphQL for Student Portfolio Projects: A Decision Guide](rest-vs-graphql-student-portfolios.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-29 |
 | [How to Guess Exam Questions Using Past Papers and Testing](guess-exam-questions-past-papers.md) | Tanya Gupta | — | 2026-12-29 |
 | [Demystifying Cache-Control Directives for Web Performance](cache-control-directives-web-performance.md) | Tarun Dilwal | AgenticEngr | — | 2026-12-28 |
