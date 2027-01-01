@@ -9,6 +9,7 @@ anyone can browse the whole archive in one place.
 
 | Article | Author | Subject | Published |
 |---|---|---|---|
+| [Decoding the N+1 Query Problem in ORM Applications](decoding-n1-query-problem-orm.md) | Tarun Dilwal | AgenticEngr | — | 2027-01-01 |
 | [Why a Five-Sentence Summary Beats Highlighters Before Exams](five-sentence-summary-beats-highlighters.md) | Tanya Gupta | — | 2027-01-01 |
 | [Why Adding An Index Makes One Query Fast And Another Slower](database-indexes-fast-queries-slow-writes.md) | Tarun Dilwal | AgenticEngr | — | 2027-01-01 |
 | [Why Guessing Exam Questions Beats Re-Reading Your Textbook](guessing-exam-questions-beats-studying.md) | Tanya Gupta | — | 2026-12-31 |
